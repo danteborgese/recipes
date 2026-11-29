@@ -5,10 +5,16 @@ summary: "Chicken curry with rice. Marinade the day before."
 order: 4
 eyebrow: "From Jesse"
 meta: "Marinade the day before · rice soaks 45 min · sauce simmers 20 min"
-hero: poster
-mark: curry
+hero: photo
+image: images/jesses-curry.jpg
+imageAlt: "Jesse's chicken curry with rice and cilantro, with naan on the side"
+imageWidth: 1200
+imageHeight: 1600
+imagePosition: center 84%
 ogImage: og/jesses-curry.jpg
-ogImageAlt: "Jesse's Curry, chicken curry with rice, from the Borgese Family Cookbook"
+ogImageAlt: "Jesse's chicken curry with rice and cilantro, with naan on the side"
+ogImageWidth: 1200
+ogImageHeight: 630
 stats:
   - value: "Day before"
     label: Marinade
