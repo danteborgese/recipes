@@ -35,8 +35,8 @@ const {
 
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const image = new URL(sitePath(ogImage), Astro.site).href;
-const documentTitle =
-  ogTitle === "Dante's Recipes" ? ogTitle : `${ogTitle} · Dante's Recipes`;
+const siteName = "Borgese Family Cookbook";
+const documentTitle = ogTitle === siteName ? ogTitle : `${ogTitle} · ${siteName}`;
 ---
 
 <!doctype html>
@@ -53,7 +53,9 @@ const documentTitle =
     <link rel="icon" href={sitePath("favicon.svg")} type="image/svg+xml" />
     <link rel="apple-touch-icon" href={sitePath("apple-touch-icon.png")} />
     {preloadImage && <link rel="preload" as="image" href={sitePath(preloadImage)} />}
-    <meta property="og:site_name" content="Dante's Recipes" />
+    <meta name="application-name" content={siteName} />
+    <meta name="apple-mobile-web-app-title" content={siteName} />
+    <meta property="og:site_name" content={siteName} />
     <meta property="og:type" content={pageType} />
     <meta property="og:title" content={ogTitle} />
     <meta property="og:description" content={description} />

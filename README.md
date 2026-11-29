@@ -1,4 +1,4 @@
-# Dante's Recipes
+# Borgese Family Cookbook
 
 A small, unofficial site for recipes worth texting someone. Each recipe has its own page, so a link like `/recipes/jesses-turkey-soup/` opens straight to that dish.
 
@@ -27,7 +27,7 @@ order: 3
 eyebrow: Weeknight
 hero: poster
 ogImage: og/home.jpg
-ogImageAlt: Dante's Recipes
+ogImageAlt: Borgese Family Cookbook
 ingredientGroups:
   - heading: You'll need
     items:
@@ -69,7 +69,7 @@ imageHeight: 1600
 imagePosition: center 55%
 ```
 
-`imagePosition` is the home-card focal point, written as a CSS `object-position`. Use it when a portrait photo would otherwise crop faces.
+`imagePosition` is the home-card focal point, written as a CSS `object-position`. Use it when a portrait photo would otherwise crop faces. Set `cardImage`, `cardImageAlt`, and `cardImagePosition` when the card should use a different photo than the hero.
 
 A step can carry a small photo with `image`, `imageAlt`, `imageWidth`, and `imageHeight`. If the file is only a few hundred pixels wide, leave it at that size. The page will not stretch a hero wider than 480px when `imageWidth` is 520 or less.
 

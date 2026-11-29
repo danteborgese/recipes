@@ -12,15 +12,15 @@ const description = "A few family recipes, written down so they're easy to send.
 ---
 
 <Base
-  title="Dante's Recipes"
-  ogTitle="Dante's Recipes"
+  title="Borgese Family Cookbook"
+  ogTitle="Borgese Family Cookbook"
   description={description}
   ogImage="og/home.jpg"
-  ogImageAlt="Dante's Recipes, a few family recipes written down so they're easy to send."
+  ogImageAlt="Borgese Family Cookbook, a few family recipes written down so they're easy to send."
 >
   <header class="wrap mast">
     <p class="eyebrow">From the kitchen</p>
-    <h1>Dante's Recipes</h1>
+    <h1>Borgese Family Cookbook</h1>
     <p class="lede">{description}</p>
     <div class="rule" aria-hidden="true"></div>
   </header>
@@ -33,13 +33,17 @@ const description = "A few family recipes, written down so they're easy to send.
             <li>
               <a class="card" href={sitePath(`${recipe.id}/`)}>
                 <div class="card-media">
-                  {recipe.data.hero === "photo" && recipe.data.image ? (
+                  {recipe.data.hero === "photo" && (recipe.data.cardImage || recipe.data.image) ? (
                     <img
-                      src={sitePath(recipe.data.image)}
-                      alt=""
+                      src={sitePath(recipe.data.cardImage || recipe.data.image)}
+                      alt={recipe.data.cardImage ? recipe.data.cardImageAlt || "" : ""}
                       width={recipe.data.imageWidth}
                       height={recipe.data.imageHeight}
-                      style={recipe.data.imagePosition ? `object-position: ${recipe.data.imagePosition}` : undefined}
+                      style={
+                        (recipe.data.cardImagePosition || recipe.data.imagePosition)
+                          ? `object-position: ${recipe.data.cardImagePosition || recipe.data.imagePosition}`
+                          : undefined
+                      }
                     />
                   ) : (
                     <div class="card-poster">

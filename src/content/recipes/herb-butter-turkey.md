@@ -13,6 +13,9 @@ image: images/herb-butter-turkey.jpg
 imageAlt: Dante and his brother Lucci holding the platter of roasted turkey pieces
 imageWidth: 1200
 imageHeight: 1600
+cardImage: images/herb-butter-turkey-sliced.jpg
+cardImageAlt: "Sliced herb butter turkey on a blue platter"
+cardImagePosition: center 65%
 ogImage: og/herb-butter-turkey.jpg
 ogImageAlt: Dante and his brother Lucci holding the platter of roasted turkey pieces
 stats:
