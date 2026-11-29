@@ -66,7 +66,10 @@ image: images/weeknight-beans.jpg
 imageAlt: What the picture shows
 imageWidth: 1200
 imageHeight: 1600
+imagePosition: center 55%
 ```
+
+`imagePosition` is the home-card focal point, written as a CSS `object-position`. Use it when a portrait photo would otherwise crop faces.
 
 A step can carry a small photo with `image`, `imageAlt`, `imageWidth`, and `imageHeight`. If the file is only a few hundred pixels wide, leave it at that size. The page will not stretch a hero wider than 480px when `imageWidth` is 520 or less.
 

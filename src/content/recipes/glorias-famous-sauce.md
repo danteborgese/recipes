@@ -10,7 +10,7 @@ image: images/gloria/buon-appetito.jpg
 imageAlt: "Nana and her three grandsons in aprons, under the words Buon Appetito."
 imageWidth: 480
 imageHeight: 640
-imagePosition: center top
+imagePosition: center 55%
 ogImage: images/gloria/buon-appetito.jpg
 ogImageAlt: "Nana and her three grandsons in aprons, under the words Buon Appetito."
 ogImageWidth: 480
