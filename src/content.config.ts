@@ -1,0 +1,104 @@
+import { defineCollection } from "astro:content";
+import { glob } from "astro/loaders";
+import { z } from "astro/zod";
+
+const ingredient = z.union([
+  z.string(),
+  z.object({
+    amount: z.number(),
+    unit: z.string().optional(),
+    unitOne: z.string().optional(),
+    name: z.string(),
+    one: z.string().optional(),
+    whole: z.boolean().optional(),
+  }),
+]);
+
+const recipes = defineCollection({
+  loader: glob({ pattern: "**/*.md", base: "./src/content/recipes" }),
+  schema: z
+    .object({
+      title: z.string(),
+      titleLines: z.array(z.string()).optional(),
+      description: z.string(),
+      summary: z.string().optional(),
+      order: z.number(),
+      eyebrow: z.string().optional(),
+      subtitle: z.string().optional(),
+      badge: z.string().optional(),
+      meta: z.string().optional(),
+      hero: z.enum(["photo", "poster"]),
+      image: z.string().optional(),
+      imageAlt: z.string().optional(),
+      imageWidth: z.number().optional(),
+      imageHeight: z.number().optional(),
+      ogImage: z.string(),
+      ogImageAlt: z.string(),
+      stats: z
+        .array(z.object({ value: z.string(), label: z.string() }))
+        .optional(),
+      scaler: z
+        .object({
+          label: z.string(),
+          unit: z.string(),
+          base: z.number(),
+          options: z.array(z.number()),
+        })
+        .optional(),
+      ingredientsHeading: z.string().optional(),
+      ingredientGroups: z.array(
+        z.object({
+          heading: z.string(),
+          items: z.array(ingredient),
+        }),
+      ),
+      tools: z.string().optional(),
+      toolsHeading: z.string().optional(),
+      sections: z.array(
+        z.object({
+          heading: z.string(),
+          steps: z.array(
+            z.object({
+              title: z.string().optional(),
+              detail: z.string(),
+            }),
+          ),
+        }),
+      ),
+      callout: z
+        .object({
+          lead: z.string(),
+          body: z.string(),
+        })
+        .optional(),
+      links: z
+        .array(
+          z.object({
+            title: z.string(),
+            site: z.string().optional(),
+            href: z.string().url(),
+          }),
+        )
+        .optional(),
+      ps: z.string().optional(),
+      footnote: z.string().optional(),
+    })
+    .superRefine((data, ctx) => {
+      if (data.hero === "photo" && !data.image) {
+        ctx.addIssue({
+          code: "custom",
+          message: "A photo recipe needs an image path.",
+          path: ["image"],
+        });
+      }
+      if (data.hero === "photo" && !data.imageAlt) {
+        ctx.addIssue({
+          code: "custom",
+          message: "A photo recipe needs imageAlt.",
+          path: ["imageAlt"],
+        });
+      }
+    }),
+});
+
+export const collections = { recipes };

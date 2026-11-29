@@ -1,0 +1,79 @@
+---
+interface Props {
+  label: string;
+  unit: string;
+  base: number;
+  options: number[];
+}
+const { label, unit, base, options } = Astro.props;
+---
+
+<fieldset class="scaler" data-base={base} data-unit={unit}>
+  <legend>
+    <span class="scaler-label">{label}</span>
+    <span class="scaler-base">Base recipe: {base} {unit}</span>
+  </legend>
+  <div class="weight-options" role="group" aria-label={label}>
+    {
+      options.map((weight) => (
+        <button
+          type="button"
+          data-weight={weight}
+          aria-pressed={weight === base ? "true" : "false"}
+        >
+          <span>
+            {weight} {unit}
+          </span>
+          {weight === base && <small>base</small>}
+        </button>
+      ))
+    }
+  </div>
+  <p class="scaler-status" aria-live="polite">Showing the {base} {unit} recipe.</p>
+</fieldset>
+
+<script>
+  import { formatIngredient } from "../lib/scale.js";
+
+  document.querySelectorAll(".scaler").forEach((root) => {
+    if (!(root instanceof HTMLElement) || root.dataset.ready === "true") return;
+    root.dataset.ready = "true";
+
+    const base = Number(root.dataset.base);
+    const unit = root.dataset.unit || "";
+    const status = root.querySelector(".scaler-status");
+
+    const apply = (weight) => {
+      const factor = weight / base;
+      document.querySelectorAll("[data-amount]").forEach((node) => {
+        if (!(node instanceof HTMLElement)) return;
+        node.textContent = formatIngredient(
+          {
+            amount: node.dataset.amount,
+            unit: node.dataset.unit,
+            unitOne: node.dataset.unitOne,
+            name: node.dataset.name,
+            one: node.dataset.one,
+            whole: node.dataset.whole,
+          },
+          factor,
+        );
+      });
+      root.querySelectorAll("button").forEach((button) => {
+        if (!(button instanceof HTMLButtonElement)) return;
+        button.setAttribute(
+          "aria-pressed",
+          Number(button.dataset.weight) === weight ? "true" : "false",
+        );
+      });
+      if (status) status.textContent = `Showing the ${weight} ${unit} recipe.`;
+    };
+
+    root.querySelectorAll("button").forEach((button) => {
+      button.addEventListener("click", () => {
+        if (!(button instanceof HTMLButtonElement)) return;
+        apply(Number(button.dataset.weight));
+      });
+    });
+  });
+</script>
