@@ -54,7 +54,7 @@ Useful fields:
 | `order` | Home-page order, smallest first |
 | `hero` | `poster` for a typographic header, or `photo` |
 | `badge` | Small label, such as `Gluten Free` |
-| `ogImage` | Path inside `public/` to a 1200×630 JPEG for the link preview |
+| `ogImage` | Path inside `public/` for the link preview. Wide photos work best at 1200×630. A smaller photo can set `ogImageWidth` and `ogImageHeight` |
 | `stats` | Short timing or temperature chips |
 | `callout`, `links`, `ps`, `footnote` | A note, a source link, a postscript, and a footer note |
 
@@ -67,6 +67,8 @@ imageAlt: What the picture shows
 imageWidth: 1200
 imageHeight: 1600
 ```
+
+A step can carry a small photo with `image`, `imageAlt`, `imageWidth`, and `imageHeight`. If the file is only a few hundred pixels wide, leave it at that size. The page will not stretch a hero wider than 480px when `imageWidth` is 520 or less.
 
 ### A recipe that scales
 

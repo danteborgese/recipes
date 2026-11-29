@@ -27,6 +27,8 @@ const factor = 1;
   description={data.description}
   ogImage={data.ogImage}
   ogImageAlt={data.ogImageAlt}
+  ogImageWidth={data.ogImageWidth}
+  ogImageHeight={data.ogImageHeight}
   pageType="article"
   preloadImage={data.hero === "photo" ? data.image : undefined}
 >
@@ -36,7 +38,7 @@ const factor = 1;
   <main id="content" class="wrap recipe">
     {
       data.hero === "photo" && data.image && (
-        <figure class="hero-photo">
+        <figure class:list={["hero-photo", (data.imageWidth ?? 1200) <= 520 && "is-modest"]}>
           <img
             src={sitePath(data.image)}
             alt={data.imageAlt}
@@ -98,6 +100,30 @@ const factor = 1;
       </div>
     )}
 
+    {
+      data.companion && (
+        <figure class="companion">
+          <img
+            src={sitePath(data.companion.image)}
+            alt={data.companion.alt}
+            width={data.companion.width}
+            height={data.companion.height}
+          />
+          {data.companion.caption && <figcaption>{data.companion.caption}</figcaption>}
+        </figure>
+      )
+    }
+
+    {
+      data.quote && (
+        <blockquote class="pull">
+          {data.quote.lead && <p class="pull-lead">{data.quote.lead}</p>}
+          <p>{data.quote.text}</p>
+          {data.quote.aside && <p class="pull-aside">{data.quote.aside}</p>}
+        </blockquote>
+      )
+    }
+
     <section class="block">
       {data.ingredientsHeading && <h2>{data.ingredientsHeading}</h2>}
       {
@@ -117,7 +143,14 @@ const factor = 1;
             <ul class="ingredients">
               {group.items.map((item) =>
                 typeof item === "string" ? (
-                  <li>{item}</li>
+                  item.startsWith("about ") ? (
+                    <li>
+                      <span class="about">about</span>
+                      {item.slice(6)}
+                    </li>
+                  ) : (
+                    <li>{item}</li>
+                  )
                 ) : (
                   <li
                     data-amount={item.amount}
@@ -135,6 +168,7 @@ const factor = 1;
           </div>
         ))
       }
+      {data.ingredientsNote && <p class="ingredients-note">{data.ingredientsNote}</p>}
     </section>
 
     {
@@ -150,13 +184,22 @@ const factor = 1;
       data.sections.map((section) => (
         <section class="block">
           <h2>{section.heading}</h2>
-          <ol class="steps">
+          <ol class="steps" style={section.start ? `counter-reset: step ${section.start - 1}` : undefined}>
             {section.steps.map((step) => (
-              <li>
+              <li class={step.image ? "with-photo" : undefined}>
                 <div>
                   {step.title && <p class="step-title">{step.title}</p>}
                   <p class="step-detail">{step.detail}</p>
                 </div>
+                {step.image && (
+                  <img
+                    class="step-photo"
+                    src={sitePath(step.image)}
+                    alt={step.imageAlt}
+                    width={step.imageWidth}
+                    height={step.imageHeight}
+                  />
+                )}
               </li>
             ))}
           </ol>

@@ -39,6 +39,7 @@ const description = "A few family recipes, written down so they're easy to send.
                       alt=""
                       width={recipe.data.imageWidth}
                       height={recipe.data.imageHeight}
+                      style={recipe.data.imagePosition ? `object-position: ${recipe.data.imagePosition}` : undefined}
                     />
                   ) : (
                     <div class="card-poster">

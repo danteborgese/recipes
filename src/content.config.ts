@@ -32,8 +32,11 @@ const recipes = defineCollection({
       imageAlt: z.string().optional(),
       imageWidth: z.number().optional(),
       imageHeight: z.number().optional(),
+      imagePosition: z.string().optional(),
       ogImage: z.string(),
       ogImageAlt: z.string(),
+      ogImageWidth: z.number().optional(),
+      ogImageHeight: z.number().optional(),
       stats: z
         .array(z.object({ value: z.string(), label: z.string() }))
         .optional(),
@@ -46,6 +49,23 @@ const recipes = defineCollection({
         })
         .optional(),
       ingredientsHeading: z.string().optional(),
+      ingredientsNote: z.string().optional(),
+      companion: z
+        .object({
+          image: z.string(),
+          alt: z.string(),
+          width: z.number(),
+          height: z.number(),
+          caption: z.string().optional(),
+        })
+        .optional(),
+      quote: z
+        .object({
+          lead: z.string().optional(),
+          text: z.string(),
+          aside: z.string().optional(),
+        })
+        .optional(),
       ingredientGroups: z.array(
         z.object({
           heading: z.string(),
@@ -57,10 +77,15 @@ const recipes = defineCollection({
       sections: z.array(
         z.object({
           heading: z.string(),
+          start: z.number().optional(),
           steps: z.array(
             z.object({
               title: z.string().optional(),
               detail: z.string(),
+              image: z.string().optional(),
+              imageAlt: z.string().optional(),
+              imageWidth: z.number().optional(),
+              imageHeight: z.number().optional(),
             }),
           ),
         }),

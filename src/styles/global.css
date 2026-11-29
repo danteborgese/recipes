@@ -225,6 +225,61 @@ h1, h2, h3 {
   border-radius: 18px;
 }
 
+.hero-photo.is-modest {
+  width: min(100%, 480px);
+}
+
+.companion {
+  margin: 1.35rem 0 0;
+  width: min(100%, 17.5rem);
+}
+
+.companion img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+}
+
+.companion figcaption {
+  margin-top: 0.4rem;
+  font-family: var(--sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.pull {
+  margin: 1.35rem 0 0;
+  padding: 0.15rem 0 0.15rem 1rem;
+  border-left: 3px solid var(--chili);
+}
+
+.pull p {
+  margin: 0;
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 500;
+  font-size: 1.35rem;
+  line-height: 1.35;
+}
+
+.pull .pull-lead,
+.pull .pull-aside {
+  font-family: var(--text);
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1.02rem;
+  line-height: 1.5;
+  color: var(--ink);
+}
+
+.pull-lead { margin-bottom: 0.4rem; }
+
+.pull-aside { margin-top: 0.55rem; color: var(--muted); }
+
 .poster {
   padding-top: 1.15rem;
 }
@@ -411,6 +466,22 @@ h1, h2, h3 {
   background: var(--chili);
 }
 
+.about {
+  margin-right: 0.35rem;
+  font-family: var(--sans);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--chili);
+}
+
+.ingredients-note {
+  margin: 0.85rem 0 0;
+  color: var(--muted);
+  font-size: 0.98rem;
+}
+
 .tools p { margin: 0; }
 
 .steps {
@@ -430,6 +501,20 @@ h1, h2, h3 {
 }
 
 .steps li:last-child { border-bottom: 1px solid var(--line); }
+
+.steps li.with-photo {
+  grid-template-columns: 2rem minmax(0, 1fr) 6.5rem;
+  align-items: start;
+}
+
+.step-photo {
+  width: 6.5rem;
+  height: 8.25rem;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 10px;
+  margin-top: 0.1rem;
+}
 
 .steps li::before {
   content: counter(step);
