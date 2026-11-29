@@ -1,0 +1,43 @@
+---
+interface Props {
+  title?: string;
+}
+const { title } = Astro.props;
+---
+
+<svg
+  class="herb-mark"
+  viewBox="0 0 180 168"
+  fill="none"
+  role={title ? "img" : "presentation"}
+  aria-hidden={title ? undefined : "true"}
+  aria-label={title}
+>
+  <path
+    d="M36 78h108c-4 28-24 48-54 48S40 106 36 78z"
+    fill="#f4e3b6"
+    stroke="#8d3d2c"
+    stroke-width="1.7"
+    stroke-linejoin="round"></path>
+  <path
+    d="M28 78h124"
+    stroke="#8d3d2c"
+    stroke-width="1.7"
+    stroke-linecap="round"></path>
+  <path
+    d="M58 78c6-16 14-26 32-30 10-2 18 2 24 10"
+    stroke="#c6a15c"
+    stroke-width="1.4"
+    stroke-linecap="round"></path>
+  <circle cx="70" cy="96" r="3.2" fill="#8d3d2c"></circle>
+  <circle cx="88" cy="104" r="2.6" fill="#3d5c49"></circle>
+  <circle cx="104" cy="94" r="3" fill="#c6a15c"></circle>
+  <circle cx="92" cy="88" r="2.2" fill="#8d3d2c"></circle>
+  <path
+    d="M48 132c18-10 34-14 52-8"
+    stroke="#3d5c49"
+    stroke-width="1.5"
+    stroke-linecap="round"></path>
+  <ellipse cx="46" cy="128" rx="7" ry="2.8" fill="#3d5c49" transform="rotate(-30 46 128)"></ellipse>
+  <ellipse cx="62" cy="122" rx="6.5" ry="2.6" fill="#4e6f59" transform="rotate(-12 62 122)"></ellipse>
+</svg>
