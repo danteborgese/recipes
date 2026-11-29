@@ -8,9 +8,13 @@ summary: Lemon herb butter, broken into five pieces. Overnight, then about 3 hou
 order: 1
 eyebrow: Thanksgiving 2026
 meta: "12–14 lb turkey · 8–10 servings · Overnight in the fridge, then about 3 hr on the day"
-hero: poster
+hero: photo
+image: images/herb-butter-turkey.jpg
+imageAlt: Dante and his brother Lucci holding the platter of roasted turkey pieces
+imageWidth: 1200
+imageHeight: 1600
 ogImage: og/herb-butter-turkey.jpg
-ogImageAlt: "Herb Butter Turkey in Five Pieces, a recipe card from Dante's Recipes"
+ogImageAlt: Dante and his brother Lucci holding the platter of roasted turkey pieces
 stats:
   - value: "425° then 300°"
     label: Oven
