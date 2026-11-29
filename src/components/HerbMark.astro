@@ -1,0 +1,40 @@
+---
+interface Props {
+  title?: string;
+}
+const { title } = Astro.props;
+---
+
+<svg
+  class="herb-mark"
+  viewBox="0 0 180 168"
+  fill="none"
+  role={title ? "img" : "presentation"}
+  aria-hidden={title ? undefined : "true"}
+  aria-label={title}
+>
+  <g transform="translate(78 86)">
+    <circle r="38" fill="#f4e3b6" stroke="#8d3d2c" stroke-width="1.7"></circle>
+    <circle r="24" stroke="#c6a15c" stroke-width="1.15"></circle>
+    <path
+      d="M0-24v48M-24 0h48M-17-17 17 17M-17 17 17-17"
+      stroke="#d2b06a"
+      stroke-width="1.05"></path>
+    <circle r="4" fill="#fbf6ee" stroke="#c6a15c" stroke-width="0.9"></circle>
+  </g>
+  <path
+    d="M22 150c22-34 40-46 68-74 16-16 36-28 62-34"
+    stroke="#3d5c49"
+    stroke-width="1.7"
+    stroke-linecap="round"></path>
+  <ellipse cx="46" cy="128" rx="9" ry="3.5" fill="#3d5c49" transform="rotate(-58 46 128)"></ellipse>
+  <ellipse cx="40" cy="116" rx="8" ry="3.2" fill="#2c4a38" transform="rotate(28 40 116)"></ellipse>
+  <ellipse cx="62" cy="112" rx="9" ry="3.4" fill="#4e6f59" transform="rotate(-64 62 112)"></ellipse>
+  <ellipse cx="56" cy="100" rx="8" ry="3.1" fill="#2c4a38" transform="rotate(18 56 100)"></ellipse>
+  <ellipse cx="80" cy="94" rx="8.5" ry="3.3" fill="#3d5c49" transform="rotate(-48 80 94)"></ellipse>
+  <ellipse cx="74" cy="82" rx="8" ry="3.1" fill="#2c4a38" transform="rotate(8 74 82)"></ellipse>
+  <ellipse cx="98" cy="76" rx="8" ry="3.1" fill="#4e6f59" transform="rotate(-36 98 76)"></ellipse>
+  <ellipse cx="112" cy="64" rx="7.5" ry="2.9" fill="#3d5c49" transform="rotate(-24 112 64)"></ellipse>
+  <ellipse cx="128" cy="54" rx="7" ry="2.7" fill="#4e6f59" transform="rotate(-16 128 54)"></ellipse>
+  <ellipse cx="142" cy="48" rx="6" ry="2.4" fill="#2c4a38" transform="rotate(-8 142 48)"></ellipse>
+</svg>

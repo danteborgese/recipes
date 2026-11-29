@@ -1,0 +1,195 @@
+---
+import { getCollection, render } from "astro:content";
+import HerbMark from "../components/HerbMark.astro";
+import Scaler from "../components/Scaler.astro";
+import Base from "../layouts/Base.astro";
+import { formatIngredient } from "../lib/scale.js";
+import { sitePath } from "../lib/paths.js";
+
+export async function getStaticPaths() {
+  const recipes = await getCollection("recipes");
+  return recipes.map((recipe) => ({
+    params: { id: recipe.id },
+    props: { recipe },
+  }));
+}
+
+const { recipe } = Astro.props;
+const { Content } = await render(recipe);
+const data = recipe.data;
+const hasIntro = Boolean(recipe.body?.trim());
+const factor = 1;
+---
+
+<Base
+  title={data.title}
+  ogTitle={data.title}
+  description={data.description}
+  ogImage={data.ogImage}
+  ogImageAlt={data.ogImageAlt}
+  pageType="article"
+  preloadImage={data.hero === "photo" ? data.image : undefined}
+>
+  <header class="site-header wrap">
+    <a class="wordmark" href={sitePath()}>Dante's Recipes</a>
+  </header>
+  <main id="content" class="wrap recipe">
+    {
+      data.hero === "photo" && data.image && (
+        <figure class="hero-photo">
+          <img
+            src={sitePath(data.image)}
+            alt={data.imageAlt}
+            width={data.imageWidth}
+            height={data.imageHeight}
+            fetchpriority="high"
+          />
+        </figure>
+      )
+    }
+
+    {
+      data.hero === "poster" ? (
+        <header class="poster">
+          <div class="poster-text">
+            {data.eyebrow && <p class="eyebrow">{data.eyebrow}</p>}
+            <h1>
+              {data.titleLines?.length
+                ? data.titleLines.map((line) => <span class="title-line">{line}</span>)
+                : data.title}
+            </h1>
+            {data.meta && <p class="meta">{data.meta}</p>}
+          </div>
+          <div class="poster-mark">
+            <HerbMark />
+          </div>
+        </header>
+      ) : (
+        <header class="recipe-head">
+          {data.badge && <p class="badge">{data.badge}</p>}
+          {data.eyebrow && <p class="eyebrow">{data.eyebrow}</p>}
+          <h1>
+            {data.titleLines?.length
+              ? data.titleLines.map((line) => <span class="title-line">{line}</span>)
+              : data.title}
+          </h1>
+          {data.subtitle && <p class="subtitle">{data.subtitle}</p>}
+        </header>
+      )
+    }
+
+    {
+      data.stats && data.stats.length > 0 && (
+        <dl class="stats">
+          {data.stats.map((stat) => (
+            <div>
+              <dt>{stat.label}</dt>
+              <dd>{stat.value}</dd>
+            </div>
+          ))}
+        </dl>
+      )
+    }
+
+    {hasIntro && (
+      <div class="prose">
+        <Content />
+      </div>
+    )}
+
+    <section class="block">
+      {data.ingredientsHeading && <h2>{data.ingredientsHeading}</h2>}
+      {
+        data.scaler && (
+          <Scaler
+            label={data.scaler.label}
+            unit={data.scaler.unit}
+            base={data.scaler.base}
+            options={data.scaler.options}
+          />
+        )
+      }
+      {
+        data.ingredientGroups.map((group) => (
+          <div class="ingredient-group">
+            {data.ingredientsHeading ? <h3>{group.heading}</h3> : <h2>{group.heading}</h2>}
+            <ul class="ingredients">
+              {group.items.map((item) =>
+                typeof item === "string" ? (
+                  <li>{item}</li>
+                ) : (
+                  <li
+                    data-amount={item.amount}
+                    data-unit={item.unit}
+                    data-unit-one={item.unitOne}
+                    data-name={item.name}
+                    data-one={item.one}
+                    data-whole={item.whole ? "true" : "false"}
+                  >
+                    {formatIngredient(item, factor)}
+                  </li>
+                ),
+              )}
+            </ul>
+          </div>
+        ))
+      }
+    </section>
+
+    {
+      data.tools && (
+        <section class="block tools">
+          <h2>{data.toolsHeading || "Tools"}</h2>
+          <p>{data.tools}</p>
+        </section>
+      )
+    }
+
+    {
+      data.sections.map((section) => (
+        <section class="block">
+          <h2>{section.heading}</h2>
+          <ol class="steps">
+            {section.steps.map((step) => (
+              <li>
+                <div>
+                  {step.title && <p class="step-title">{step.title}</p>}
+                  <p class="step-detail">{step.detail}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </section>
+      ))
+    }
+
+    {
+      data.callout && (
+        <aside class="callout">
+          <p class="callout-lead">{data.callout.lead}</p>
+          <p>{data.callout.body}</p>
+        </aside>
+      )
+    }
+
+    {
+      data.links?.map((link) => (
+        <a class="source-link" href={link.href}>
+          {link.site && <span class="source-kicker">{link.site}</span>}
+          <span class="source-title">{link.title}</span>
+        </a>
+      ))
+    }
+
+    {
+      data.ps && (
+        <aside class="ps">
+          <p class="ps-label">P.S.</p>
+          <p>{data.ps}</p>
+        </aside>
+      )
+    }
+
+    {data.footnote && <p class="footnote">{data.footnote}</p>}
+  </main>
+</Base>

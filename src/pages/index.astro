@@ -1,0 +1,66 @@
+---
+import { getCollection } from "astro:content";
+import HerbMark from "../components/HerbMark.astro";
+import Base from "../layouts/Base.astro";
+import { sitePath } from "../lib/paths.js";
+
+const recipes = (await getCollection("recipes")).sort(
+  (a, b) => a.data.order - b.data.order,
+);
+
+const description = "A few family recipes, written down so they're easy to send.";
+---
+
+<Base
+  title="Dante's Recipes"
+  ogTitle="Dante's Recipes"
+  description={description}
+  ogImage="og/home.jpg"
+  ogImageAlt="Dante's Recipes, a few family recipes written down so they're easy to send."
+>
+  <header class="wrap mast">
+    <p class="eyebrow">From the kitchen</p>
+    <h1>Dante's Recipes</h1>
+    <p class="lede">{description}</p>
+    <div class="rule" aria-hidden="true"></div>
+  </header>
+  <main id="content" class="wrap home">
+    <ul class="cards">
+      {
+        recipes.map((recipe) => {
+          const cardText = recipe.data.summary || recipe.data.subtitle || recipe.data.description;
+          return (
+            <li>
+              <a class="card" href={sitePath(`${recipe.id}/`)}>
+                <div class="card-media">
+                  {recipe.data.hero === "photo" && recipe.data.image ? (
+                    <img
+                      src={sitePath(recipe.data.image)}
+                      alt=""
+                      width={recipe.data.imageWidth}
+                      height={recipe.data.imageHeight}
+                    />
+                  ) : (
+                    <div class="card-poster">
+                      <HerbMark />
+                      {recipe.data.eyebrow && <p>{recipe.data.eyebrow}</p>}
+                    </div>
+                  )}
+                </div>
+                <div class="card-body">
+                  {recipe.data.badge && <p class="badge">{recipe.data.badge}</p>}
+                  <h2>
+                    {recipe.data.titleLines?.length
+                      ? recipe.data.titleLines.map((line) => <span class="title-line">{line}</span>)
+                      : recipe.data.title}
+                  </h2>
+                  <p>{cardText}</p>
+                </div>
+              </a>
+            </li>
+          );
+        })
+      }
+    </ul>
+  </main>
+</Base>
