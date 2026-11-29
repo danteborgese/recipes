@@ -1,0 +1,21 @@
+---
+import { sitePath } from "../lib/paths.js";
+
+const target = sitePath("glorias-famous-sauce-and-meatballs/");
+const absolute = new URL(target, Astro.site).href;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gloria's Famous Sauce and Meatballs</title>
+    <meta http-equiv="refresh" content={`0; url=${target}`} />
+    <link rel="canonical" href={absolute} />
+    <meta name="robots" content="noindex" />
+  </head>
+  <body>
+    <p><a href={target}>Gloria's Famous Sauce and Meatballs</a></p>
+  </body>
+</html>
