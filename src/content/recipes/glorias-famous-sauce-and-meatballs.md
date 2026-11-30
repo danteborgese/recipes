@@ -32,6 +32,10 @@ quote:
   lead: "While sneaking in a pinch of crushed red pepper, she whispered,"
   text: "Don't tell John that I put a little bit of this in."
   aside: 'A grandson laughed: "Just a dab."'
+video: videos/glorias-famous-sauce.mp4
+videoPoster: images/gloria/buon-appetito.jpg
+videoWidth: 480
+videoHeight: 640
 ingredientsHeading: Ingredients
 ingredientsNote: "Amounts marked about are estimated from the video. Nana goes by feel."
 ingredientGroups:

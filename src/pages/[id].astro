@@ -125,6 +125,24 @@ const factor = 1;
       )
     }
 
+    {
+      data.video && (
+        <figure class="recipe-video">
+          <video
+            controls
+            playsinline
+            preload="metadata"
+            poster={data.videoPoster ? sitePath(data.videoPoster) : undefined}
+            width={data.videoWidth}
+            height={data.videoHeight}
+            aria-label={data.title}
+          >
+            <source src={sitePath(data.video)} type="video/mp4" />
+          </video>
+        </figure>
+      )
+    }
+
     <section class="block">
       {data.ingredientsHeading && <h2>{data.ingredientsHeading}</h2>}
       {

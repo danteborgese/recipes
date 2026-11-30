@@ -54,6 +54,10 @@ const recipes = defineCollection({
         .optional(),
       ingredientsHeading: z.string().optional(),
       ingredientsNote: z.string().optional(),
+      video: z.string().optional(),
+      videoPoster: z.string().optional(),
+      videoWidth: z.number().optional(),
+      videoHeight: z.number().optional(),
       companion: z
         .object({
           image: z.string(),

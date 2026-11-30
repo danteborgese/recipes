@@ -229,6 +229,19 @@ h1, h2, h3 {
   width: min(100%, 480px);
 }
 
+.recipe-video {
+  margin: 1.75rem auto 0;
+  width: min(100%, 400px);
+}
+
+.recipe-video video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 18px;
+  background: #2c241b;
+}
+
 .companion {
   margin: 1.35rem 0 0;
   width: min(100%, 17.5rem);
@@ -642,7 +655,7 @@ h1, h2, h3 {
     margin-right: 0;
   }
 
-  .hero-photo img { border-radius: 16px; }
+  .hero-photo img, .recipe-video video { border-radius: 16px; }
 }
 
 @media (min-width: 720px) {

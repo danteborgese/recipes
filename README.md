@@ -57,6 +57,7 @@ Useful fields:
 | `ogImage` | Path inside `public/` for the link preview. Wide photos work best at 1200×630. A smaller photo can set `ogImageWidth` and `ogImageHeight` |
 | `stats` | Short timing or temperature chips |
 | `callout`, `links`, `ps`, `footnote` | A note, a source link, a postscript, and a footer note |
+| `video`, `videoPoster` | Optional video placed above the ingredients. Paths are inside `public/`. Set `videoWidth` and `videoHeight` so the frame keeps its shape |
 
 For a photo, put a JPEG in `public/images/` (strip the camera metadata first, so a phone photo does not publish a location) and set:
 
