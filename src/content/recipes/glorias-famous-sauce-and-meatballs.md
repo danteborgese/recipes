@@ -33,16 +33,16 @@ quote:
   text: "Don't tell John that I put a little bit of this in."
   aside: 'A grandson laughed: "Just a dab."'
 ingredientsHeading: Ingredients
-ingredientsNote: "Amounts marked about are estimated from the video. Nana goes by feel."
+ingredientsNote: "Amounts marked about are estimated from the video. Nana goes by feel. Nana's tip: for this amount of meat, use 2 slices of bread with the crusts removed, and 2 eggs."
 ingredientGroups:
   - heading: Meatballs
     items:
-      - "2½ slices white bread"
+      - "2 slices white bread, crusts removed"
       - Water for soaking
       - about 1 to 1½ lb ground beef
       - about 1 tsp salt (Morton)
       - about 1 tsp dried parsley
-      - about 2 to 3 eggs, beaten
+      - 2 eggs, beaten
       - about ¼ to ½ cup plain bread crumbs (she uses 4C Plain)
   - heading: Sauce
     items:
@@ -56,9 +56,9 @@ sections:
   - heading: Meatballs
     start: 1
     steps:
-      - detail: Run the bread under water until completely soaked, then wring out as much water as you can.
+      - detail: Remove the crusts from 2 slices of bread. Run the bread under water until completely soaked, then wring out as much water as you can.
       - detail: Add the wet bread to the ground beef with the salt and dried parsley.
-      - detail: Add the beaten eggs and bread crumbs and mix thoroughly with your hands.
+      - detail: Add the 2 beaten eggs and bread crumbs and mix thoroughly with your hands.
       - detail: Roll into balls about the size of a golf ball and set them on a foil-lined baking sheet.
         image: images/gloria/rolling-meatballs.jpg
         imageAlt: Nana rolling the meat mixture between her hands, with a bowl of meat on the counter.
