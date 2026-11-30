@@ -33,7 +33,7 @@ quote:
   text: "Don't tell John that I put a little bit of this in."
   aside: 'A grandson laughed: "Just a dab."'
 ingredientsHeading: Ingredients
-ingredientsNote: "Amounts marked about are estimated from the video. Nana goes by feel. Nana's tip: for this amount of meat, use 2 slices of bread with the crusts removed, and 2 eggs."
+ingredientsNote: "Amounts marked about are estimated from the video. Nana goes by feel."
 ingredientGroups:
   - heading: Meatballs
     items:
