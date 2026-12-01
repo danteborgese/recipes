@@ -2,6 +2,7 @@
 import { getCollection } from "astro:content";
 import HerbMark from "../components/HerbMark.astro";
 import CurryMark from "../components/CurryMark.astro";
+import StewMark from "../components/StewMark.astro";
 import Base from "../layouts/Base.astro";
 import { sitePath } from "../lib/paths.js";
 
@@ -48,7 +49,7 @@ const description = "A few family recipes, written down so they're easy to send.
                     />
                   ) : (
                     <div class="card-poster">
-                      {recipe.data.mark === "curry" ? <CurryMark /> : <HerbMark />}
+                      {recipe.data.mark === "curry" ? <CurryMark /> : recipe.data.mark === "stew" ? <StewMark /> : <HerbMark />}
                       {recipe.data.eyebrow && <p>{recipe.data.eyebrow}</p>}
                     </div>
                   )}

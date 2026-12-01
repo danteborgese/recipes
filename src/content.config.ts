@@ -28,7 +28,7 @@ const recipes = defineCollection({
       badge: z.string().optional(),
       meta: z.string().optional(),
       hero: z.enum(["photo", "poster"]),
-      mark: z.enum(["herb", "curry"]).optional(),
+      mark: z.enum(["herb", "curry", "stew"]).optional(),
       image: z.string().optional(),
       imageAlt: z.string().optional(),
       imageWidth: z.number().optional(),
