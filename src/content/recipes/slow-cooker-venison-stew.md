@@ -1,13 +1,13 @@
 ---
 title: "Slow Cooker Venison Stew"
-description: "Dante's slow cooker venison stew, made with a whole deer shoulder. Sear it, cook it low until it shreds, then thicken with beurre manié."
-summary: "A whole deer shoulder, shredded when tender, thickened with beurre manié."
+description: "Dante's slow cooker venison stew, made with a deer shoulder blade. Sear it, cook it low until it shreds, then thicken with beurre manié."
+summary: "A deer shoulder blade, shredded when tender, thickened with beurre manié."
 order: 5
 eyebrow: "From Dante"
-meta: "Whole deer shoulder · low until it shreds · thicken with beurre manié"
+meta: "Deer shoulder blade · low until it shreds · thicken with beurre manié"
 hero: photo
 image: images/slow-cooker-venison-stew.jpg
-imageAlt: "A bowl of shredded venison stew with carrots and potatoes, with the stripped deer shoulder bone on a cutting board behind it"
+imageAlt: "A bowl of shredded venison stew with carrots and potatoes, with the stripped shoulder blade bone on a cutting board behind it"
 imageWidth: 1200
 imageHeight: 1600
 imagePosition: center 75%
@@ -16,7 +16,7 @@ ogImageAlt: "A bowl of shredded venison stew with carrots and potatoes"
 ogImageWidth: 1200
 ogImageHeight: 630
 stats:
-  - value: "Whole shoulder"
+  - value: "Shoulder blade"
     label: The meat
   - value: "8-10 hr"
     label: On low, then check
@@ -27,7 +27,7 @@ ingredientsNote: "For the beurre manié, use equal parts butter and flour. Start
 ingredientGroups:
   - heading: Stew
     items:
-      - 1 whole deer shoulder
+      - 1 deer shoulder blade
       - 1 to 2 tablespoons high-heat oil or fat (duck fat, bacon fat, tallow, avocado oil, or clarified butter)
       - 2 teaspoons salt, divided
       - 1 teaspoon pepper
@@ -52,16 +52,16 @@ sections:
     steps:
       - title: Trim the silver skin
         detail: "Trim off as much silver skin as possible before you cook. Definitely don't skip this."
-      - title: Sear the shoulder
-        detail: "Pat the shoulder dry and season it with some of the salt and pepper. Heat the oil or fat in a large skillet over medium-high heat, then sear the shoulder on all sides. It's worth doing, but don't get discouraged if the sear looks rough. You'll shred the meat anyway."
+      - title: Sear the shoulder blade
+        detail: "Pat the shoulder blade dry and season it with some of the salt and pepper. Heat the oil or fat in a large skillet over medium-high heat, then sear the shoulder blade on all sides. It's worth doing, but don't get discouraged if the sear looks rough. You'll shred the meat anyway."
   - heading: Cook
     steps:
       - title: Load the pot
-        detail: "Put the seared shoulder in the slow cooker with the potatoes. Layer in the carrots, celery, onion, garlic, Herbs de Provence, the remaining salt and pepper, the drained tomatoes, stock, wine, and Worcestershire sauce."
+        detail: "Put the seared shoulder blade in the slow cooker with the potatoes. Layer in the carrots, celery, onion, garlic, Herbs de Provence, the remaining salt and pepper, the drained tomatoes, stock, wine, and Worcestershire sauce."
       - title: Cook until it shreds
-        detail: "Cook on low until the meat is tender enough to shred easily. Start checking around 8 hours. A whole shoulder can take longer than cubed stew meat, often 9 to 10 hours, sometimes a little more. Go by tenderness, not the clock."
+        detail: "Cook on low until the meat is tender enough to shred easily. Start checking around 8 hours. A shoulder blade cooked whole can take longer than cubed stew meat, often 9 to 10 hours, sometimes a little more. Go by tenderness, not the clock."
       - title: Shred the meat
-        detail: "Lift out the shoulder and shred the meat, discarding the bone and any leftover silver skin or connective tissue. Return the shredded meat to the pot."
+        detail: "Lift out the shoulder blade and shred the meat, discarding the bone and any leftover silver skin or connective tissue. Return the shredded meat to the pot."
   - heading: Thicken
     steps:
       - title: Make the beurre manié
@@ -74,7 +74,7 @@ links:
   - title: Slow Cooker Venison Stew
     site: Miss Allie's Kitchen
     href: https://www.missallieskitchen.com/slow-cooker-venison-stew/
-footnote: "Adapted from Miss Allie's Kitchen. Dante uses a whole deer shoulder, from a deer he got, and thickens the stew with beurre manié instead of a starch slurry."
+footnote: "Adapted from Miss Allie's Kitchen. Dante uses a deer shoulder blade, from a deer he got, and thickens the stew with beurre manié instead of a starch slurry."
 ---
 
-Dante made this with a whole deer shoulder, not cut into chunks. Sear it, cook it low and slow until it shreds, then thicken the broth with beurre manié.
+Dante made this with a deer shoulder blade, cooked whole, not cut into chunks. Any venison cut that does well in a stew works too, such as neck, shank, or other shoulder cuts. Sear it, cook it low and slow until it shreds, then thicken the broth with beurre manié.
