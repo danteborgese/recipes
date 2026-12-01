@@ -5,10 +5,16 @@ summary: "A whole deer shoulder, shredded when tender, thickened with beurre man
 order: 5
 eyebrow: "From Dante"
 meta: "Whole deer shoulder · low until it shreds · thicken with beurre manié"
-hero: poster
-mark: stew
-ogImage: og/home.jpg
-ogImageAlt: Borgese Family Cookbook
+hero: photo
+image: images/slow-cooker-venison-stew.jpg
+imageAlt: "A bowl of shredded venison stew with carrots and potatoes, with the stripped deer shoulder bone on a cutting board behind it"
+imageWidth: 1200
+imageHeight: 1600
+imagePosition: center 75%
+ogImage: og/slow-cooker-venison-stew.jpg
+ogImageAlt: "A bowl of shredded venison stew with carrots and potatoes"
+ogImageWidth: 1200
+ogImageHeight: 630
 stats:
   - value: "Whole shoulder"
     label: The meat
