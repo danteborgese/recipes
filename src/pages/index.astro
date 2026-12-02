@@ -4,6 +4,8 @@ import HerbMark from "../components/HerbMark.astro";
 import CurryMark from "../components/CurryMark.astro";
 import StewMark from "../components/StewMark.astro";
 import ShellMark from "../components/ShellMark.astro";
+import CookieMark from "../components/CookieMark.astro";
+import LasagnaMark from "../components/LasagnaMark.astro";
 import Base from "../layouts/Base.astro";
 import { sitePath } from "../lib/paths.js";
 
@@ -50,7 +52,7 @@ const description = "A few family recipes, written down so they're easy to send.
                     />
                   ) : (
                     <div class="card-poster">
-                      {recipe.data.mark === "curry" ? <CurryMark /> : recipe.data.mark === "stew" ? <StewMark /> : recipe.data.mark === "shell" ? <ShellMark /> : <HerbMark />}
+                      {recipe.data.mark === "curry" ? <CurryMark /> : recipe.data.mark === "stew" ? <StewMark /> : recipe.data.mark === "shell" ? <ShellMark /> : recipe.data.mark === "cookie" ? <CookieMark /> : recipe.data.mark === "lasagna" ? <LasagnaMark /> : <HerbMark />}
                       {recipe.data.eyebrow && <p>{recipe.data.eyebrow}</p>}
                     </div>
                   )}

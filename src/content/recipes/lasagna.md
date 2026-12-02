@@ -1,0 +1,49 @@
+---
+title: "Lasagna"
+description: "A lasagna layering order from Jesse and Will. Bake covered until the sauce is bubbling on the bottom, then add shredded cheese and bake again."
+summary: "Layer it, bake covered until bubbling, then cheese and bake again."
+order: 10
+eyebrow: "From Jesse & Will"
+meta: "Layer, then bake until the sauce is bubbling"
+hero: poster
+mark: lasagna
+ogImage: og/home.jpg
+ogImageAlt: Borgese Family Cookbook
+stats:
+  - value: "Covered"
+    label: Until bubbling
+  - value: "Then"
+    label: Cheese and bake again
+ingredientsHeading: Ingredients
+ingredientsNote: "This is a layering order. No amounts or oven temperature were given."
+ingredientGroups:
+  - heading: "You'll need"
+    items:
+      - Sauce
+      - Noodles
+      - Ricotta mixed with an egg, shredded or grated cheese, and spinach
+      - Meat
+      - Shredded cheese, for the top
+sections:
+  - heading: "Layer, bottom to top"
+    steps:
+      - detail: Sauce
+      - detail: Noodle
+      - detail: "Ricotta mixed with an egg, shredded or grated cheese, and spinach"
+      - detail: Noodle
+      - detail: Meat
+      - detail: A little sauce
+      - detail: Noodle
+      - detail: Ricotta
+  - heading: Top
+    steps:
+      - detail: Noodle
+      - detail: Meat
+      - detail: Sauce
+  - heading: Bake
+    steps:
+      - detail: "Cover with tinfoil and bake. It's done when the sauce is bubbling on the bottom."
+      - detail: "Take the foil off, add shredded cheese, and bake again."
+---
+
+From Jesse and Will. A layering order, baked covered until the sauce is bubbling on the bottom, then finished with shredded cheese.
