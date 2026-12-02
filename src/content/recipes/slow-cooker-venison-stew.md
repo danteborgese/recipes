@@ -72,10 +72,10 @@ sections:
         detail: "Serve with crusty bread."
 closer:
   heading: "Don't forget to save the bone"
-  image: images/slow-cooker-venison-stew-bone.jpg
+  image: images/slow-cooker-venison-stew-bone-landscape.jpg
   imageAlt: "The cleaned deer shoulder blade bone held up over a wooden table"
-  imageWidth: 1200
-  imageHeight: 1600
+  imageWidth: 1600
+  imageHeight: 1200
 links:
   - title: Slow Cooker Venison Stew
     site: Miss Allie's Kitchen
