@@ -5,10 +5,16 @@ summary: "A thick cylinder of dough, baked at 380°F."
 order: 8
 eyebrow: "From Jesse & Will"
 meta: "380°F · bake 10 min, then rest 5"
-hero: poster
-mark: cookie
-ogImage: og/home.jpg
-ogImageAlt: Borgese Family Cookbook
+hero: photo
+image: images/best-batch-cookies.jpg
+imageAlt: "A tray of chocolate chip cookies on the stove"
+imageWidth: 1200
+imageHeight: 1600
+imagePosition: center 50%
+ogImage: og/best-batch-cookies.jpg
+ogImageAlt: "A tray of chocolate chip cookies on the stove"
+ogImageWidth: 1200
+ogImageHeight: 630
 stats:
   - value: "380°F"
     label: Oven

@@ -5,10 +5,16 @@ summary: "Layer it, bake covered until bubbling, then cheese and bake again."
 order: 10
 eyebrow: "From Jesse & Will"
 meta: "Layer, then bake until the sauce is bubbling"
-hero: poster
-mark: lasagna
-ogImage: og/home.jpg
-ogImageAlt: Borgese Family Cookbook
+hero: photo
+image: images/lasagna.jpg
+imageAlt: "A cheesy lasagna in a glass dish on the stove"
+imageWidth: 1200
+imageHeight: 1600
+imagePosition: center 45%
+ogImage: og/lasagna.jpg
+ogImageAlt: "A cheesy lasagna in a glass dish on the stove"
+ogImageWidth: 1200
+ogImageHeight: 630
 stats:
   - value: "Covered"
     label: Until bubbling
