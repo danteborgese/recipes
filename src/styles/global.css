@@ -616,6 +616,17 @@ h1, h2, h3 {
   font-size: 0.98rem;
 }
 
+.closer figure {
+  margin: 0.85rem 0 0;
+}
+
+.closer img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 18px;
+}
+
 .site-footer {
   padding: 2.2rem var(--pad) calc(1.6rem + env(safe-area-inset-bottom));
   text-align: center;
@@ -655,7 +666,7 @@ h1, h2, h3 {
     margin-right: 0;
   }
 
-  .hero-photo img, .recipe-video video { border-radius: 16px; }
+  .hero-photo img, .recipe-video video, .closer img { border-radius: 16px; }
 }
 
 @media (min-width: 720px) {

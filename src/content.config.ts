@@ -115,6 +115,15 @@ const recipes = defineCollection({
         .optional(),
       ps: z.string().optional(),
       footnote: z.string().optional(),
+      closer: z
+        .object({
+          heading: z.string(),
+          image: z.string(),
+          imageAlt: z.string(),
+          imageWidth: z.number(),
+          imageHeight: z.number(),
+        })
+        .optional(),
     })
     .superRefine((data, ctx) => {
       if (data.hero === "photo" && !data.image) {

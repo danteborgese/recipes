@@ -70,6 +70,12 @@ sections:
         detail: "Once the meat is tender and shredded, pinch off small pieces of the beurre manié and whisk them into the hot stew a little at a time. Keep whisking for 1 to 2 minutes after the last addition. The butter helps the flour disperse so it doesn't clump, and the heat cooks out the raw flour taste quickly. Taste and add more if you want it thicker. It usually takes effect within a couple of minutes."
       - title: Serve
         detail: "Serve with crusty bread."
+closer:
+  heading: "Don't forget to save the bone"
+  image: images/slow-cooker-venison-stew-bone.jpg
+  imageAlt: "The cleaned deer shoulder blade bone held up over a wooden table"
+  imageWidth: 1200
+  imageHeight: 1600
 links:
   - title: Slow Cooker Venison Stew
     site: Miss Allie's Kitchen

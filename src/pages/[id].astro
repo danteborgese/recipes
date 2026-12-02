@@ -237,6 +237,22 @@ const factor = 1;
     }
 
     {
+      data.closer && (
+        <section class="block closer">
+          <h2>{data.closer.heading}</h2>
+          <figure>
+            <img
+              src={sitePath(data.closer.image)}
+              alt={data.closer.imageAlt}
+              width={data.closer.imageWidth}
+              height={data.closer.imageHeight}
+            />
+          </figure>
+        </section>
+      )
+    }
+
+    {
       data.links?.map((link) => (
         <a class="source-link" href={link.href}>
           {link.site && <span class="source-kicker">{link.site}</span>}
