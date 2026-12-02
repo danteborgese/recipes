@@ -3,6 +3,7 @@ import { getCollection, render } from "astro:content";
 import HerbMark from "../components/HerbMark.astro";
 import CurryMark from "../components/CurryMark.astro";
 import StewMark from "../components/StewMark.astro";
+import ShellMark from "../components/ShellMark.astro";
 import Scaler from "../components/Scaler.astro";
 import Base from "../layouts/Base.astro";
 import { formatIngredient } from "../lib/scale.js";
@@ -65,7 +66,7 @@ const factor = 1;
             {data.meta && <p class="meta">{data.meta}</p>}
           </div>
           <div class="poster-mark">
-            {data.mark === "curry" ? <CurryMark /> : data.mark === "stew" ? <StewMark /> : <HerbMark />}
+            {data.mark === "curry" ? <CurryMark /> : data.mark === "stew" ? <StewMark /> : data.mark === "shell" ? <ShellMark /> : <HerbMark />}
           </div>
         </header>
       ) : (

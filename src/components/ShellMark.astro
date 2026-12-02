@@ -1,0 +1,59 @@
+---
+interface Props {
+  title?: string;
+}
+const { title } = Astro.props;
+---
+
+<svg
+  class="herb-mark"
+  viewBox="0 0 180 168"
+  fill="none"
+  role={title ? "img" : "presentation"}
+  aria-hidden={title ? undefined : "true"}
+  aria-label={title}
+>
+  <path
+    d="M36 102c8-34 28-58 54-58s46 24 54 58c2 10-6 22-22 28-10 4-20 6-32 6s-22-2-32-6c-16-6-24-18-22-28z"
+    fill="#f4e3b6"
+    stroke="#8d3d2c"
+    stroke-width="1.7"
+    stroke-linejoin="round"></path>
+  <path
+    d="M90 46c-2 20-16 36-28 50"
+    stroke="#c6a15c"
+    stroke-width="1.2"
+    stroke-linecap="round"></path>
+  <path
+    d="M90 46c2 20 16 36 28 50"
+    stroke="#c6a15c"
+    stroke-width="1.2"
+    stroke-linecap="round"></path>
+  <path
+    d="M90 46c-8 22-8 40-8 58"
+    stroke="#d2b06a"
+    stroke-width="1.15"
+    stroke-linecap="round"></path>
+  <path
+    d="M90 46c8 22 8 40 8 58"
+    stroke="#d2b06a"
+    stroke-width="1.15"
+    stroke-linecap="round"></path>
+  <path
+    d="M64 58c-8 16-16 30-22 44"
+    stroke="#c6a15c"
+    stroke-width="1.05"
+    stroke-linecap="round"></path>
+  <path
+    d="M116 58c8 16 16 30 22 44"
+    stroke="#c6a15c"
+    stroke-width="1.05"
+    stroke-linecap="round"></path>
+  <path
+    d="M52 148c18-8 36-10 56-4"
+    stroke="#3d5c49"
+    stroke-width="1.5"
+    stroke-linecap="round"></path>
+  <ellipse cx="50" cy="144" rx="7" ry="2.8" fill="#3d5c49" transform="rotate(-28 50 144)"></ellipse>
+  <ellipse cx="68" cy="138" rx="6.5" ry="2.6" fill="#4e6f59" transform="rotate(-10 68 138)"></ellipse>
+</svg>
