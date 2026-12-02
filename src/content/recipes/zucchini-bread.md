@@ -5,7 +5,7 @@ summary: "Mom's zucchini bread. Don't double it."
 order: 19
 author: "Mom"
 cuisine: "American"
-course: "Bread/Baking"
+course: "Dessert"
 eyebrow: "From Mom"
 meta: "1½ loaves · 350°F · 1 hour or more"
 hero: poster

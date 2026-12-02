@@ -5,7 +5,7 @@ summary: "Mom's pumpkin bread, 325°F, with raisins."
 order: 20
 author: "Mom"
 cuisine: "American"
-course: "Bread/Baking"
+course: "Dessert"
 eyebrow: "From Mom"
 meta: "2 large pans or 3 small · 325°F · 1 to 1¼ hours"
 hero: poster
