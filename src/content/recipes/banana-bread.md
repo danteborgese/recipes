@@ -1,20 +1,20 @@
 ---
 title: "Banana Bread"
-description: "Mom's banana bread, baked at 350°F for 1 hour. Makes 1 loaf."
-summary: "Mom's banana bread, 350°F for 1 hour."
+description: "Mom's banana bread, baked at 350°F for 40 minutes. Makes 1 loaf."
+summary: "Mom's banana bread, 350°F for 40 minutes."
 order: 18
 author: "Mom"
 cuisine: "American"
 course: "Dessert"
 eyebrow: "From Mom"
-meta: "1 loaf · 350°F · 1 hour"
+meta: "1 loaf · 350°F · 40 minutes"
 hero: poster
 ogImage: og/home.jpg
 ogImageAlt: Borgese Family Cookbook
 stats:
   - value: "350°F"
     label: Oven
-  - value: "1 hour"
+  - value: "40 min"
     label: Bake
   - value: "1 loaf"
     label: Yield
@@ -35,10 +35,10 @@ sections:
     steps:
       - detail: "Heat the oven to 350°F. Cream the sugar, shortening, eggs, and banana."
       - detail: "Add the dry ingredients."
-      - detail: "Bake for 1 hour. If you double the recipe, bake only 40 minutes. Makes 1 loaf."
+      - detail: "Bake for 40 minutes. Makes 1 loaf."
 callout:
   lead: Mom's notes
-  body: "You can double the recipe. Bake only 40 minutes."
+  body: "You can double the recipe."
 ---
 
-Mom's banana bread, baked at 350°F for 1 hour.
+Mom's banana bread, baked at 350°F for 40 minutes.

@@ -65,6 +65,7 @@ const showEyebrow = Boolean(data.eyebrow && data.eyebrow !== fromAuthor);
               <div class="recipe-credits">
                 {data.author && <p class="author-tag">{fromAuthor}</p>}
                 {showEyebrow && <p class="eyebrow">{data.eyebrow}</p>}
+                {data.originallyFrom && <p class="origin-line">Originally from {data.originallyFrom}</p>}
               </div>
             )}
             <h1>
@@ -87,6 +88,7 @@ const showEyebrow = Boolean(data.eyebrow && data.eyebrow !== fromAuthor);
               {data.author && <p class="author-tag">{fromAuthor}</p>}
               {data.badge && <p class="badge">{data.badge}</p>}
               {showEyebrow && <p class="eyebrow">{data.eyebrow}</p>}
+              {data.originallyFrom && <p class="origin-line">Originally from {data.originallyFrom}</p>}
             </div>
           )}
           <h1>

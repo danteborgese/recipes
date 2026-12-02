@@ -334,6 +334,15 @@ h1, h2, h3 {
 
 .recipe-credits { margin: 0 0 0.7rem; }
 
+.origin-line {
+  flex: 1 0 100%;
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+
 .site-header {
   padding: calc(0.95rem + env(safe-area-inset-top)) 0 0.15rem;
 }

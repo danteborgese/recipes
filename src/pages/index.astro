@@ -21,6 +21,7 @@ const cuisineOrder = [
   "Italian",
   "Korean",
   "Mediterranean",
+  "Mexican",
   "Spanish",
   "Tex-Mex",
 ];
@@ -157,6 +158,9 @@ function fromAuthor(author) {
                     <div class="card-meta">
                       {recipe.data.author && <p class="author-tag">{fromAuthor(recipe.data.author)}</p>}
                       {recipe.data.badge && <p class="badge">{recipe.data.badge}</p>}
+                      {recipe.data.originallyFrom && (
+                        <p class="origin-line">Originally from {recipe.data.originallyFrom}</p>
+                      )}
                     </div>
                   )}
                   <h2>
