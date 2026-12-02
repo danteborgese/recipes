@@ -3,6 +3,7 @@ title: "Oysters Rockefeller"
 description: "Oysters on the half shell, topped with a spinach mixture and Parmesan, then baked at 425°F."
 summary: "On the half shell, with spinach and Parmesan."
 order: 6
+eyebrow: "From Mom"
 meta: "1 dozen oysters · bake about 8 min at 425°F"
 hero: poster
 mark: shell

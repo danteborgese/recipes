@@ -67,9 +67,11 @@ const factor = 1;
             </h1>
             {data.meta && <p class="meta">{data.meta}</p>}
           </div>
-          <div class="poster-mark">
-            {data.mark === "curry" ? <CurryMark /> : data.mark === "stew" ? <StewMark /> : data.mark === "shell" ? <ShellMark /> : data.mark === "cookie" ? <CookieMark /> : data.mark === "lasagna" ? <LasagnaMark /> : <HerbMark />}
-          </div>
+          {data.mark && (
+            <div class="poster-mark">
+              {data.mark === "curry" ? <CurryMark /> : data.mark === "stew" ? <StewMark /> : data.mark === "shell" ? <ShellMark /> : data.mark === "cookie" ? <CookieMark /> : data.mark === "lasagna" ? <LasagnaMark /> : data.mark === "herb" ? <HerbMark /> : null}
+            </div>
+          )}
         </header>
       ) : (
         <header class="recipe-head">

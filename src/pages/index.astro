@@ -52,7 +52,7 @@ const description = "A few family recipes, written down so they're easy to send.
                     />
                   ) : (
                     <div class="card-poster">
-                      {recipe.data.mark === "curry" ? <CurryMark /> : recipe.data.mark === "stew" ? <StewMark /> : recipe.data.mark === "shell" ? <ShellMark /> : recipe.data.mark === "cookie" ? <CookieMark /> : recipe.data.mark === "lasagna" ? <LasagnaMark /> : <HerbMark />}
+                      {recipe.data.mark === "curry" ? <CurryMark /> : recipe.data.mark === "stew" ? <StewMark /> : recipe.data.mark === "shell" ? <ShellMark /> : recipe.data.mark === "cookie" ? <CookieMark /> : recipe.data.mark === "lasagna" ? <LasagnaMark /> : recipe.data.mark === "herb" ? <HerbMark /> : null}
                       {recipe.data.eyebrow && <p>{recipe.data.eyebrow}</p>}
                     </div>
                   )}

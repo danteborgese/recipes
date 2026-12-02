@@ -3,6 +3,7 @@ title: "Clams Casino"
 description: "Clams on the half shell, topped with garlic bread crumbs and an optional strip of bacon, then broiled."
 summary: "On the half shell, with garlic crumbs and bacon."
 order: 7
+eyebrow: "From Mom"
 meta: "2 dozen clams · broil until the bacon is semi-crisp"
 hero: poster
 mark: shell
