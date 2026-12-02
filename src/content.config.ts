@@ -24,6 +24,7 @@ const recipes = defineCollection({
       summary: z.string().optional(),
       order: z.number(),
       eyebrow: z.string().optional(),
+      author: z.string().optional(),
       subtitle: z.string().optional(),
       badge: z.string().optional(),
       meta: z.string().optional(),

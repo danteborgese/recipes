@@ -6,6 +6,7 @@ titleLines:
 description: "Seared chicken in a lemon, wine, caper, and basil sauce, served over penne. From Mom."
 summary: "Seared chicken in a lemon, caper, and basil sauce, over penne."
 order: 14
+author: "Mom"
 eyebrow: "From Mom"
 meta: "Serves 4 · penne about 10 min · sauce 3-4 min after the sear"
 hero: poster

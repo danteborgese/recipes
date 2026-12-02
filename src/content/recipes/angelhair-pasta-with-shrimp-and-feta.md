@@ -6,6 +6,7 @@ titleLines:
 description: "Angelhair tossed with shrimp, tomatoes, basil, and feta. From Mom."
 summary: "Shrimp, tomatoes, basil, and feta, over angelhair."
 order: 16
+author: "Mom"
 eyebrow: "From Mom"
 meta: "Serves 6 · angelhair about 3 min · about 20 min if the shrimp are prepped"
 hero: poster

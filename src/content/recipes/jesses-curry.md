@@ -3,6 +3,7 @@ title: "Jesse's Curry"
 description: "Chicken curry with rice. Soak the rice, marinade the chicken the day before, and simmer a tomato sauce you can blend and cream up."
 summary: "Chicken curry with rice. Marinade the day before."
 order: 4
+author: "Jesse"
 eyebrow: "From Jesse"
 meta: "Marinade the day before · rice soaks 45 min · sauce simmers 20 min"
 hero: photo

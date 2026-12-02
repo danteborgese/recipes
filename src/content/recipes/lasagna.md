@@ -3,6 +3,7 @@ title: "Lasagna"
 description: "A lasagna layering order from Jesse and Will. Bake covered until the sauce is bubbling on the bottom, then add shredded cheese and bake again."
 summary: "Layer it, bake covered until bubbling, then cheese and bake again."
 order: 10
+author: "Jesse & Will"
 eyebrow: "From Jesse & Will"
 meta: "Layer, then bake until the sauce is bubbling"
 hero: photo

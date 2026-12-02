@@ -3,6 +3,7 @@ title: "Pumpkin Bread"
 description: "Mom's pumpkin bread, baked at 325°F for 1 to 1¼ hours. Makes 2 large pans or 3 small pans."
 summary: "Mom's pumpkin bread, 325°F, with raisins."
 order: 20
+author: "Mom"
 eyebrow: "From Mom"
 meta: "2 large pans or 3 small · 325°F · 1 to 1¼ hours"
 hero: poster

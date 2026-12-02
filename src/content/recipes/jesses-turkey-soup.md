@@ -2,6 +2,7 @@
 title: "Jesse's Turkey Soup"
 description: "Thanksgiving may be over, but the best meal may be yet to come. A gluten free turkey soup that scales for a 10, 20, or 30 pound bird."
 order: 2
+author: "Jesse"
 subtitle: Thanksgiving may be over, but the best meal may be yet to come.
 badge: Gluten Free
 hero: photo

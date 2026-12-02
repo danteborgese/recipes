@@ -6,6 +6,7 @@ titleLines:
 description: "Skirt steak slow cooked in a crock pot with soy sauce, gochujang, and honey, then shredded and finished with oyster sauce and toasted sesame oil."
 summary: "Skirt steak in the crock pot for 6 hours, then shredded."
 order: 9
+author: "Jesse & Will"
 eyebrow: "From Jesse & Will"
 meta: "48 oz skirt steak · 6 hours in the crock pot"
 hero: photo

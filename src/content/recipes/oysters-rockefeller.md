@@ -3,6 +3,7 @@ title: "Oysters Rockefeller"
 description: "Oysters on the half shell, topped with a spinach mixture and Parmesan, then baked at 425°F."
 summary: "On the half shell, with spinach and Parmesan."
 order: 6
+author: "Mom"
 eyebrow: "From Mom"
 meta: "1 dozen oysters · bake about 8 min at 425°F"
 hero: poster
@@ -26,7 +27,7 @@ ingredientGroups:
       - 1½ cups blanched chopped spinach
       - ⅓ cup Italian bread crumbs
       - Tabasco sauce (don't forget)
-      - Salt and pepper
+      - Salt and pepper (you can skip the salt)
       - ¼ cup fresh grated Parmesan
       - Rock salt, for the sheet pan
 toolsHeading: Tools
@@ -36,13 +37,16 @@ sections:
     steps:
       - detail: "Melt the butter in a saute pan and add the scallions and fennel. Cook until wilted."
       - detail: "Add the spinach and cook about 5 minutes, until the moisture evaporates."
-      - detail: "Stir in the bread crumbs and mix well. Season with a few drops of Tabasco, salt, and pepper, then set aside."
+      - detail: "Stir in the bread crumbs and mix well. Season with a few drops of Tabasco, and with salt and pepper if you like, then set aside."
   - heading: Shuck and bake
     steps:
       - detail: "Shuck the oysters to the half shell, making sure the muscle is free from the bottom shell and there are no shell pieces."
       - detail: "Put them on a sheet pan covered with rock salt."
       - detail: "Distribute the spinach mixture evenly over the oysters and sprinkle with the grated Parmesan."
       - detail: "Bake about 8 minutes at 425°F."
+callout:
+  lead: Mom's notes
+  body: "You can skip the salt."
 ---
 
 Oysters on the half shell, topped with a spinach mixture and Parmesan, then baked.

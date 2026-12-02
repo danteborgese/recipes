@@ -3,6 +3,7 @@ title: "Beef Pot Pie"
 description: "A beef chuck stew with carrots and potatoes. Mom skips the pastry and usually skips the green beans, so this is a pot pie stew with an optional crust."
 summary: "A pot pie stew, with an optional crust."
 order: 13
+author: "Mom"
 eyebrow: "From Mom"
 meta: "6 portions · 350°F, then 425°F if you add a crust"
 hero: poster

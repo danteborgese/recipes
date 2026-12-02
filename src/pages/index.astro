@@ -13,7 +13,27 @@ const recipes = (await getCollection("recipes")).sort(
   (a, b) => a.data.order - b.data.order,
 );
 
+const authorOrder = ["Mom", "Jesse & Will", "Jesse", "Nana", "Dante"];
+const authors = [...new Set(recipes.map((recipe) => recipe.data.author).filter(Boolean))].sort(
+  (a, b) => {
+    const indexA = authorOrder.indexOf(a);
+    const indexB = authorOrder.indexOf(b);
+    return (indexA === -1 ? 99 : indexA) - (indexB === -1 ? 99 : indexB) || a.localeCompare(b);
+  },
+);
+
 const description = "A few family recipes, written down so they're easy to send.";
+
+function searchText(recipe) {
+  return [recipe.data.title, recipe.data.summary, recipe.data.subtitle, recipe.data.description, recipe.data.author]
+    .filter(Boolean)
+    .join(" ")
+    .toLowerCase();
+}
+
+function fromAuthor(author) {
+  return `From ${author}`;
+}
 ---
 
 <Base
@@ -30,12 +50,33 @@ const description = "A few family recipes, written down so they're easy to send.
     <div class="rule" aria-hidden="true"></div>
   </header>
   <main id="content" class="wrap home">
+    <div class="cookbook-filters" data-recipe-filter>
+      <div class="filter-authors" role="group" aria-label="Filter by author">
+        <button type="button" data-filter-author="all" aria-pressed="true">All</button>
+        {authors.map((author) => (
+          <button type="button" data-filter-author={author} aria-pressed="false">
+            {author}
+          </button>
+        ))}
+      </div>
+      <div class="filter-search">
+        <label for="recipe-search" class="visually-hidden">Search recipes</label>
+        <input
+          id="recipe-search"
+          type="search"
+          placeholder="Search recipes"
+          autocomplete="off"
+          enterkeyhint="search"
+        />
+      </div>
+      <p id="filter-status" class="filter-status" role="status" aria-live="polite"></p>
+    </div>
     <ul class="cards">
       {
         recipes.map((recipe) => {
           const cardText = recipe.data.summary || recipe.data.subtitle || recipe.data.description;
           return (
-            <li>
+            <li data-author={recipe.data.author || ""} data-search={searchText(recipe)}>
               <a class="card" href={sitePath(`${recipe.id}/`)}>
                 <div class="card-media">
                   {recipe.data.hero === "photo" && (recipe.data.cardImage || recipe.data.image) ? (
@@ -58,7 +99,12 @@ const description = "A few family recipes, written down so they're easy to send.
                   )}
                 </div>
                 <div class="card-body">
-                  {recipe.data.badge && <p class="badge">{recipe.data.badge}</p>}
+                  {(recipe.data.author || recipe.data.badge) && (
+                    <div class="card-meta">
+                      {recipe.data.author && <p class="author-tag">{fromAuthor(recipe.data.author)}</p>}
+                      {recipe.data.badge && <p class="badge">{recipe.data.badge}</p>}
+                    </div>
+                  )}
                   <h2>
                     {recipe.data.titleLines?.length
                       ? recipe.data.titleLines.map((line) => <span class="title-line">{line}</span>)
@@ -73,4 +119,5 @@ const description = "A few family recipes, written down so they're easy to send.
       }
     </ul>
   </main>
+  <script src="../scripts/recipe-filter.js"></script>
 </Base>

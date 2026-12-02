@@ -3,6 +3,7 @@ title: "Italian Meat Loaf"
 description: "A rolled meat loaf stuffed with basil, sun-dried tomatoes, and smoked mozzarella. From Mom."
 summary: "Rolled and stuffed with basil, sun-dried tomatoes, and mozzarella."
 order: 12
+author: "Mom"
 eyebrow: "From Mom"
 meta: "8-10 portions · 375°F · about 1 hour, then 10 min more"
 hero: poster
@@ -48,7 +49,7 @@ sections:
       - detail: "Serve hot with tomato sauce, or chill and slice thin."
 callout:
   lead: Mom's notes
-  body: "Mom also adds Worcestershire, grated cheese, Dijon, and thyme. No amounts were written on the card."
+  body: "Mom also adds Worcestershire, grated cheese, Dijon, and thyme. She free pours; it depends on how much meat you use, probably at least 2 tablespoons."
 ---
 
 A rolled meat loaf stuffed with basil, sun-dried tomatoes, and smoked mozzarella. From Mom.

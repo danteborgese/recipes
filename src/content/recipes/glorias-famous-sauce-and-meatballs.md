@@ -3,6 +3,7 @@ title: "Gloria's Famous Sauce and Meatballs"
 description: "One Christmas, Gloria's grandsons showed up with grocery bags so Nana could teach them her famous sauce. Chop the onions very small, and brown them until they're almost burnt."
 summary: "Meatballs and sauce, with Nana's two secrets."
 order: 3
+author: "Nana"
 eyebrow: Christmas
 meta: "Makes 14 meatballs · about 2.5 hours"
 hero: photo

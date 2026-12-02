@@ -3,6 +3,7 @@ title: "Banana Bread"
 description: "Mom's banana bread, baked at 350°F for 1 hour. Makes 1 loaf."
 summary: "Mom's banana bread, 350°F for 1 hour."
 order: 18
+author: "Mom"
 eyebrow: "From Mom"
 meta: "1 loaf · 350°F · 1 hour"
 hero: poster
@@ -32,10 +33,10 @@ sections:
     steps:
       - detail: "Heat the oven to 350°F. Cream the sugar, shortening, eggs, and banana."
       - detail: "Add the dry ingredients."
-      - detail: "Bake for 1 hour. Makes 1 loaf."
+      - detail: "Bake for 1 hour. If you double the recipe, bake only 40 minutes. Makes 1 loaf."
 callout:
   lead: Mom's notes
-  body: 'The card says "Can double. Cook 40 min only" (unclear on the card).'
+  body: "You can double the recipe. Bake only 40 minutes."
 ---
 
 Mom's banana bread, baked at 350°F for 1 hour.

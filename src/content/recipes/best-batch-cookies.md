@@ -3,6 +3,7 @@ title: "Best Batch Cookies"
 description: "Salted butter cookies with brown sugar, white (light) sugar, cornstarch, vanilla, and chocolate chips. Bake at 380°F for 10 minutes, then rest 5."
 summary: "A thick cylinder of dough, baked at 380°F."
 order: 8
+author: "Jesse & Will"
 eyebrow: "From Jesse & Will"
 meta: "380°F · bake 10 min, then rest 5"
 hero: photo

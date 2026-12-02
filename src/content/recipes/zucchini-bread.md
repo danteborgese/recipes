@@ -3,6 +3,7 @@ title: "Zucchini Bread"
 description: "Mom's zucchini bread, baked at 350°F for 1 hour or more. Makes 1½ loaves. Don't double it."
 summary: "Mom's zucchini bread. Don't double it."
 order: 19
+author: "Mom"
 eyebrow: "From Mom"
 meta: "1½ loaves · 350°F · 1 hour or more"
 hero: poster
@@ -36,7 +37,7 @@ sections:
       - detail: "Bake at 350°F for 1 hour or more. Makes 1½ loaves."
 callout:
   lead: Mom's notes
-  body: "DON'T DOUBLE."
+  body: "Don't double this one; it won't cook properly."
 ---
 
 Mom's zucchini bread, baked at 350°F for 1 hour or more. Makes 1½ loaves.

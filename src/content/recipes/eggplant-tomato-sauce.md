@@ -3,6 +3,7 @@ title: "Eggplant Tomato Sauce"
 description: "Mom's eggplant sauce with peppers, olives, capers, and wine, simmered for 1 hour."
 summary: "Eggplant, peppers, olives, and capers, simmered 1 hour."
 order: 17
+author: "Mom"
 eyebrow: "From Mom"
 meta: "Simmer 1 hour"
 hero: poster
@@ -21,8 +22,8 @@ ingredientGroups:
       - 3 cups tomatoes
       - ½ cup sliced black olives
       - 3-4 teaspoons capers
-      - 1 teaspoon oregano, basil, salt, and pepper (unclear on the card whether this is 1 teaspoon of each)
-      - ⅔ cup dry white or red wine (unclear on the card; it may read ⅔ cup or 2 cups)
+      - 1 teaspoon each oregano, basil, salt, and pepper
+      - 2 cups dry white or red wine
       - 12 oz tomato paste
 sections:
   - heading: Cook
@@ -31,7 +32,7 @@ sections:
       - detail: "Simmer 1 hour."
 callout:
   lead: Mom's notes
-  body: 'This is Mom''s own handwritten card, headed "From the kitchen of Mom."'
+  body: 'This is Mom''s own handwritten card, headed "From the kitchen of Mom." She says, "I free pour everything."'
 ---
 
 Mom's eggplant sauce with peppers, olives, capers, and wine, simmered for 1 hour.

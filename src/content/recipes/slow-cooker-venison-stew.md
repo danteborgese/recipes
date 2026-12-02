@@ -3,6 +3,7 @@ title: "Slow Cooker Venison Stew"
 description: "Dante's slow cooker venison stew, made with a deer shoulder blade. Sear it, cook it low until it shreds, then thicken with beurre manié."
 summary: "A deer shoulder blade, shredded when tender, thickened with beurre manié."
 order: 5
+author: "Dante"
 eyebrow: "From Dante"
 meta: "Deer shoulder blade · low until it shreds · thicken with beurre manié"
 hero: photo
