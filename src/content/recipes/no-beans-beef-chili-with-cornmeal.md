@@ -7,6 +7,8 @@ description: "A crock pot chili without beans, finished with a cornmeal topping 
 summary: "Crock pot chili, finished with cornmeal and cheddar."
 order: 11
 author: "Mom"
+cuisine: "Tex-Mex"
+course: "Entree"
 eyebrow: "From Mom"
 meta: "Serves 6-8 · Low 8 to 10 hours, or High 4 to 5 hours"
 hero: poster

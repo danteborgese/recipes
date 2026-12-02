@@ -4,6 +4,8 @@ description: "One Christmas, Gloria's grandsons showed up with grocery bags so N
 summary: "Meatballs and sauce, with Nana's two secrets."
 order: 3
 author: "Nana"
+cuisine: "Italian"
+course: "Entree"
 eyebrow: Christmas
 meta: "Makes 14 meatballs · about 2.5 hours"
 hero: photo

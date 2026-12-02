@@ -4,6 +4,8 @@ description: "Mashed sweet potatoes with a Special K, walnut, and brown sugar to
 summary: "Sweet potatoes with a Special K and walnut topping. Bake at 350°F for 30 minutes, uncovered."
 order: 22
 author: "Mom"
+cuisine: "American"
+course: "Side"
 eyebrow: "From Mom"
 meta: "350°F · 30 minutes, uncovered"
 hero: poster

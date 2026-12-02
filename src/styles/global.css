@@ -218,54 +218,73 @@ h1, h2, h3 {
 
 .cookbook-filters {
   display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.75rem 1rem;
-  margin: 1.15rem 0 0;
+  flex-direction: column;
+  gap: 0.45rem;
+  margin: 1.05rem 0 0;
 }
 
-.filter-authors {
+.filter-row {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.4rem;
+  align-items: center;
+  gap: 0.3rem 0.5rem;
 }
 
-.filter-authors button {
+.filter-label {
+  flex: 0 0 4.4rem;
   margin: 0;
-  padding: 0.32rem 0.75rem;
+  font-family: var(--sans);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.filter-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.28rem;
+  flex: 1 1 12rem;
+}
+
+.filter-chips button {
+  margin: 0;
+  padding: 0.2rem 0.58rem;
   border: 1px solid var(--line);
   border-radius: 999px;
   background: transparent;
   color: var(--ink);
   font-family: var(--sans);
-  font-size: 0.82rem;
+  font-size: 0.78rem;
   font-weight: 600;
-  letter-spacing: 0.02em;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
   cursor: pointer;
 }
 
-.filter-authors button[aria-pressed="true"] {
+.filter-chips button[aria-pressed="true"] {
   background: var(--chili);
   border-color: var(--chili);
   color: #fbf6ef;
 }
 
 .filter-search {
-  flex: 1 1 12rem;
-  min-width: min(100%, 12rem);
+  width: 100%;
+  margin: 0.15rem 0 0;
 }
 
 .filter-search input {
   width: 100%;
-  max-width: 18rem;
+  max-width: 22rem;
   margin: 0;
-  padding: 0.4rem 0.75rem;
+  padding: 0.35rem 0.75rem;
   border: 1px solid var(--line);
   border-radius: 999px;
   background: var(--card);
   color: var(--ink);
   font-family: var(--sans);
-  font-size: 0.95rem;
+  font-size: 0.92rem;
 }
 
 .filter-search input::placeholder {
@@ -273,15 +292,18 @@ h1, h2, h3 {
 }
 
 .filter-status {
-  flex: 1 0 100%;
   margin: 0;
-  min-height: 1.2em;
+  min-height: 1.15em;
   font-family: var(--sans);
-  font-size: 0.85rem;
+  font-size: 0.82rem;
   color: var(--muted);
 }
 
 .filter-status:empty { display: none; }
+
+@media (max-width: 599px) {
+  .filter-label { flex: 0 0 100%; }
+}
 
 .author-tag {
   display: inline-block;
@@ -803,7 +825,7 @@ h1, h2, h3 {
   .card:hover { transform: translateY(-2px); }
   .weight-options button:not([aria-pressed="true"]):hover { background: #f7f1e6; }
   .source-link:hover { border-color: #d2bba4; }
-  .filter-authors button:not([aria-pressed="true"]):hover { background: #f7f1e6; }
+  .filter-chips button:not([aria-pressed="true"]):hover { background: #f7f1e6; }
 }
 
 @media (prefers-reduced-motion: reduce) {

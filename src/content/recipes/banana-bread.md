@@ -4,6 +4,8 @@ description: "Mom's banana bread, baked at 350°F for 1 hour. Makes 1 loaf."
 summary: "Mom's banana bread, 350°F for 1 hour."
 order: 18
 author: "Mom"
+cuisine: "American"
+course: "Bread/Baking"
 eyebrow: "From Mom"
 meta: "1 loaf · 350°F · 1 hour"
 hero: poster

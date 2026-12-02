@@ -4,6 +4,8 @@ description: "A dense apple and pecan cake baked in a tube pan at 350°F for 1½
 summary: "Apple and pecan cake, in a tube pan, 350°F for 1½ hours."
 order: 21
 author: "Mom"
+cuisine: "French"
+course: "Dessert"
 eyebrow: "From Mom"
 meta: "Tube pan · 350°F · 1½ hours"
 hero: poster

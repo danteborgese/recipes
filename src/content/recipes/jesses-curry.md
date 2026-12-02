@@ -4,6 +4,8 @@ description: "Chicken curry with rice. Soak the rice, marinade the chicken the d
 summary: "Chicken curry with rice. Marinade the day before."
 order: 4
 author: "Jesse"
+cuisine: "Indian"
+course: "Entree"
 eyebrow: "From Jesse"
 meta: "Marinade the day before · rice soaks 45 min · sauce simmers 20 min"
 hero: photo

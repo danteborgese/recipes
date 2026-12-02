@@ -13,19 +13,43 @@ const recipes = (await getCollection("recipes")).sort(
   (a, b) => a.data.order - b.data.order,
 );
 
-const authorOrder = ["Mom", "Jesse & Will", "Jesse", "Nana", "Dante"];
-const authors = [...new Set(recipes.map((recipe) => recipe.data.author).filter(Boolean))].sort(
-  (a, b) => {
-    const indexA = authorOrder.indexOf(a);
-    const indexB = authorOrder.indexOf(b);
+const authorOrder = ["Mom", "Jesse", "Nana", "Dante"];
+const cuisineOrder = [
+  "American",
+  "French",
+  "Indian",
+  "Italian",
+  "Korean",
+  "Mediterranean",
+  "Spanish",
+  "Tex-Mex",
+];
+const courseOrder = ["Appetizer", "Entree", "Side", "Bread/Baking", "Dessert"];
+
+function sortedValues(values, order) {
+  return [...new Set(values.filter(Boolean))].sort((a, b) => {
+    const indexA = order.indexOf(a);
+    const indexB = order.indexOf(b);
     return (indexA === -1 ? 99 : indexA) - (indexB === -1 ? 99 : indexB) || a.localeCompare(b);
-  },
-);
+  });
+}
+
+const authors = sortedValues(recipes.map((recipe) => recipe.data.author), authorOrder);
+const cuisines = sortedValues(recipes.map((recipe) => recipe.data.cuisine), cuisineOrder);
+const courses = sortedValues(recipes.map((recipe) => recipe.data.course), courseOrder);
 
 const description = "A few family recipes, written down so they're easy to send.";
 
 function searchText(recipe) {
-  return [recipe.data.title, recipe.data.summary, recipe.data.subtitle, recipe.data.description, recipe.data.author]
+  return [
+    recipe.data.title,
+    recipe.data.summary,
+    recipe.data.subtitle,
+    recipe.data.description,
+    recipe.data.author,
+    recipe.data.cuisine,
+    recipe.data.course,
+  ]
     .filter(Boolean)
     .join(" ")
     .toLowerCase();
@@ -51,13 +75,38 @@ function fromAuthor(author) {
   </header>
   <main id="content" class="wrap home">
     <div class="cookbook-filters" data-recipe-filter>
-      <div class="filter-authors" role="group" aria-label="Filter by author">
-        <button type="button" data-filter-author="all" aria-pressed="true">All</button>
-        {authors.map((author) => (
-          <button type="button" data-filter-author={author} aria-pressed="false">
-            {author}
-          </button>
-        ))}
+      <div class="filter-row">
+        <p class="filter-label" id="filter-author-label">Author</p>
+        <div class="filter-chips" role="group" aria-labelledby="filter-author-label">
+          <button type="button" data-filter-author="all" aria-pressed="true">All</button>
+          {authors.map((author) => (
+            <button type="button" data-filter-author={author} aria-pressed="false">
+              {author}
+            </button>
+          ))}
+        </div>
+      </div>
+      <div class="filter-row">
+        <p class="filter-label" id="filter-cuisine-label">Cuisine</p>
+        <div class="filter-chips" role="group" aria-labelledby="filter-cuisine-label">
+          <button type="button" data-filter-cuisine="all" aria-pressed="true">All</button>
+          {cuisines.map((cuisine) => (
+            <button type="button" data-filter-cuisine={cuisine} aria-pressed="false">
+              {cuisine}
+            </button>
+          ))}
+        </div>
+      </div>
+      <div class="filter-row">
+        <p class="filter-label" id="filter-course-label">Course</p>
+        <div class="filter-chips" role="group" aria-labelledby="filter-course-label">
+          <button type="button" data-filter-course="all" aria-pressed="true">All</button>
+          {courses.map((course) => (
+            <button type="button" data-filter-course={course} aria-pressed="false">
+              {course}
+            </button>
+          ))}
+        </div>
       </div>
       <div class="filter-search">
         <label for="recipe-search" class="visually-hidden">Search recipes</label>
@@ -76,7 +125,12 @@ function fromAuthor(author) {
         recipes.map((recipe) => {
           const cardText = recipe.data.summary || recipe.data.subtitle || recipe.data.description;
           return (
-            <li data-author={recipe.data.author || ""} data-search={searchText(recipe)}>
+            <li
+              data-author={recipe.data.author || ""}
+              data-cuisine={recipe.data.cuisine || ""}
+              data-course={recipe.data.course || ""}
+              data-search={searchText(recipe)}
+            >
               <a class="card" href={sitePath(`${recipe.id}/`)}>
                 <div class="card-media">
                   {recipe.data.hero === "photo" && (recipe.data.cardImage || recipe.data.image) ? (

@@ -4,6 +4,8 @@ description: "Oysters on the half shell, topped with a spinach mixture and Parme
 summary: "On the half shell, with spinach and Parmesan."
 order: 6
 author: "Mom"
+cuisine: "American"
+course: "Appetizer"
 eyebrow: "From Mom"
 meta: "1 dozen oysters · bake about 8 min at 425°F"
 hero: poster

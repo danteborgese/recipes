@@ -4,6 +4,8 @@ description: "Clams on the half shell, topped with garlic bread crumbs and an op
 summary: "On the half shell, with garlic crumbs and bacon."
 order: 7
 author: "Mom"
+cuisine: "American"
+course: "Appetizer"
 eyebrow: "From Mom"
 meta: "2 dozen clams · broil until the bacon is semi-crisp"
 hero: poster

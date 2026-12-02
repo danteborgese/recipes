@@ -4,6 +4,8 @@ description: "Mom's eggplant sauce with peppers, olives, capers, and wine, simme
 summary: "Eggplant, peppers, olives, and capers, simmered 1 hour."
 order: 17
 author: "Mom"
+cuisine: "Italian"
+course: "Entree"
 eyebrow: "From Mom"
 meta: "Simmer 1 hour"
 hero: poster

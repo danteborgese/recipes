@@ -4,6 +4,8 @@ description: "Mom's zucchini bread, baked at 350°F for 1 hour or more. Makes 1�
 summary: "Mom's zucchini bread. Don't double it."
 order: 19
 author: "Mom"
+cuisine: "American"
+course: "Bread/Baking"
 eyebrow: "From Mom"
 meta: "1½ loaves · 350°F · 1 hour or more"
 hero: poster

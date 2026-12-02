@@ -4,6 +4,8 @@ description: "A beef chuck stew with carrots and potatoes. Mom skips the pastry 
 summary: "A pot pie stew, with an optional crust."
 order: 13
 author: "Mom"
+cuisine: "American"
+course: "Entree"
 eyebrow: "From Mom"
 meta: "6 portions · 350°F, then 425°F if you add a crust"
 hero: poster

@@ -6,8 +6,10 @@ titleLines:
 description: "Skirt steak slow cooked in a crock pot with soy sauce, gochujang, and honey, then shredded and finished with oyster sauce and toasted sesame oil."
 summary: "Skirt steak in the crock pot for 6 hours, then shredded."
 order: 9
-author: "Jesse & Will"
-eyebrow: "From Jesse & Will"
+author: "Jesse"
+cuisine: "Korean"
+course: "Entree"
+eyebrow: "From Jesse"
 meta: "48 oz skirt steak · 6 hours in the crock pot"
 hero: photo
 image: images/korean-bbq-skirt-steak.jpg
@@ -54,4 +56,4 @@ callout:
   body: "Add the oyster sauce and toasted sesame oil after cooking and shredding the beef for the best flavor. Adding them at the beginning by accident still tasted delicious, but they're generally better at the end."
 ---
 
-From Jesse and Will. Skirt steak in the crock pot for 6 hours, then shredded and finished with oyster sauce and toasted sesame oil.
+From Jesse. Skirt steak in the crock pot for 6 hours, then shredded and finished with oyster sauce and toasted sesame oil.

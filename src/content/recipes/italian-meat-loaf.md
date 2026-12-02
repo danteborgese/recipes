@@ -4,6 +4,8 @@ description: "A rolled meat loaf stuffed with basil, sun-dried tomatoes, and smo
 summary: "Rolled and stuffed with basil, sun-dried tomatoes, and mozzarella."
 order: 12
 author: "Mom"
+cuisine: "Italian"
+course: "Entree"
 eyebrow: "From Mom"
 meta: "8-10 portions · 375°F · about 1 hour, then 10 min more"
 hero: poster

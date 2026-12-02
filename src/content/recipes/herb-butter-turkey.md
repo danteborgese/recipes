@@ -7,6 +7,8 @@ description: "A 12–14 lb turkey in five pieces, with lemon herb butter. Overni
 summary: Lemon herb butter, broken into five pieces. Overnight, then about 3 hours.
 order: 1
 author: "Dante"
+cuisine: "American"
+course: "Entree"
 eyebrow: Thanksgiving 2026
 meta: "12–14 lb turkey · 8–10 servings · Overnight in the fridge, then about 3 hr on the day"
 hero: photo

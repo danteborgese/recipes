@@ -7,6 +7,8 @@ description: "Seared sea scallops with a lime and chili sour cream. Mom uses chi
 summary: "Seared scallops with a chili sour cream. Mom uses chili powder."
 order: 15
 author: "Mom"
+cuisine: "American"
+course: "Entree"
 eyebrow: "From Mom"
 meta: "Serves 4-6 · chili cream blooms 5-10 min · sear 2-3 min, then 1-3 min"
 hero: poster
