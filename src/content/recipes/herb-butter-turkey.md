@@ -6,6 +6,7 @@ titleLines:
 description: "A 12–14 lb turkey in five pieces, with lemon herb butter. Overnight in the fridge, then about 3 hours. Breast at 150°, thighs at 170°."
 summary: Lemon herb butter, broken into five pieces. Overnight, then about 3 hours.
 order: 1
+author: "Dante"
 eyebrow: Thanksgiving 2026
 meta: "12–14 lb turkey · 8–10 servings · Overnight in the fridge, then about 3 hr on the day"
 hero: photo
